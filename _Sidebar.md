@@ -16,5 +16,5 @@
 
 **Links**
 
-- [Discord](https://discord.gg/ZFfxJevHrg)
+- [Discord](https://discord.gg/X6xZvRRQ9s)
 - [Website](https://wxtrmc.net)
